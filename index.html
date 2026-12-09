@@ -1,0 +1,540 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Yosalina Dahoklory</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f6ff;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* NAVIGASI */
+        nav {
+            background-color: #123c69;
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #8ecaff;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #123c69, #2878b5);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .lingkaran {
+            width: 120px;
+            height: 120px;
+            background-color: white;
+            color: #123c69;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+            border: 5px solid #a8d8ff;
+        }
+
+        /* KONTEN */
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #123c69;
+            border-bottom: 3px solid #2878b5;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #2878b5;
+            margin-top: 15px;
+        }
+
+        p {
+            text-align: justify;
+            margin-bottom: 12px;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* BIODATA */
+        .biodata p {
+            margin: 12px 0;
+        }
+
+        /* TABEL PENDIDIKAN */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background-color: #123c69;
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid #b8cde0;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf5ff;
+        }
+
+        /* KARYA */
+        .karya {
+            background-color: #edf5ff;
+            padding: 18px;
+            border-left: 5px solid #2878b5;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* MOTTO */
+        .motto {
+            background-color: #e1efff;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            color: #123c69;
+            font-size: 20px;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 650px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 12px;
+            }
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            .container {
+                width: 94%;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th, td {
+                padding: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGASI -->
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#biodata">Biodata</a>
+    <a href="#pendidikan">Pendidikan</a>
+    <a href="#pengalaman">Pengalaman</a>
+    <a href="#karya">Karya</a>
+    <a href="#tujuan">Harapan</a>
+    <a href="#motto">Motto</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <div class="lingkaran">YD</div>
+    <h1>YOSALINA DAHOKLORY</h1>
+    <p>Mahasiswa Pendidikan Matematika</p>
+    <p>Universitas Pattimura</p>
+    <p>Kisar, Kabupaten Maluku Barat Daya</p>
+</header>
+
+<div class="container">
+
+    <!-- TENTANG DIRI -->
+    <section id="tentang">
+        <h2>1. Tentang Diri Saya</h2>
+
+        <p>
+            Perkenalkan, nama saya Yosalina Dahoklory.
+            Saya merupakan mahasiswa Program Studi Pendidikan
+            Matematika di Universitas Pattimura. Saya berasal
+            dari Kisar, Kabupaten Maluku Barat Daya.
+            Saat ini, saya sedang menempuh pendidikan
+            Strata 1 (S1) dengan penuh semangat dan tekad
+            untuk meraih cita-cita.
+        </p>
+
+        <p>
+            Saya adalah pribadi yang memiliki keinginan untuk
+            terus belajar, berkembang, dan memperoleh pengalaman
+            baru. Saya percaya bahwa pendidikan merupakan salah
+            satu jalan untuk mencapai masa depan yang lebih baik.
+            Saya berusaha menjadi pribadi yang disiplin,
+            bertanggung jawab, mandiri, dan mampu bekerja sama
+            dengan orang lain.
+        </p>
+
+        <p>
+            Saya memiliki ketertarikan dalam bidang pendidikan,
+            khususnya pendidikan matematika. Saya ingin
+            mengembangkan kemampuan dan kreativitas dalam
+            menciptakan pembelajaran matematika yang menarik,
+            menyenangkan, serta mudah dipahami oleh peserta didik.
+        </p>
+    </section>
+
+    <!-- BIODATA -->
+    <section id="biodata" class="biodata">
+        <h2>2. Biodata Diri</h2>
+
+        <p><b>Nama Lengkap:</b> Yosalina Dahoklory</p>
+        <p><b>NIM:</b> 202489004</p>
+        <p><b>Program Studi:</b> Pendidikan Matematika</p>
+        <p><b>Perguruan Tinggi:</b> Universitas Pattimura</p>
+        <p><b>Asal Daerah:</b> Kisar, Kabupaten Maluku Barat Daya</p>
+    </section>
+
+    <!-- RIWAYAT PENDIDIKAN -->
+    <section id="pendidikan">
+        <h2>3. Riwayat Pendidikan</h2>
+
+        <p>
+            Pendidikan merupakan bagian penting dalam perjalanan
+            hidup saya. Melalui pendidikan, saya memperoleh
+            pengetahuan, pengalaman, serta pembelajaran yang
+            membantu mengembangkan kemampuan dan membentuk
+            karakter diri.
+        </p>
+
+        <table>
+            <tr>
+                <th>No.</th>
+                <th>Jenjang</th>
+                <th>Nama Sekolah/Perguruan Tinggi</th>
+                <th>Keterangan</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>SD</td>
+                <td>SD Inpres Naumatang</td>
+                <td>Lulus 2018</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>SMP</td>
+                <td>SMP Negeri Satu Atap Lurang</td>
+                <td>Lulus 2021</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>SMA</td>
+                <td>SMA Negeri 16 MBD</td>
+                <td>Lulus 2024</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>S1</td>
+                <td>Universitas Pattimura</td>
+                <td>Sedang ditempuh</td>
+            </tr>
+        </table>
+
+        <p><b>Program Studi:</b> Pendidikan Matematika</p>
+
+        <p>
+            Melalui perjalanan pendidikan tersebut, saya belajar
+            untuk menjadi pribadi yang lebih mandiri, disiplin,
+            bertanggung jawab, dan pantang menyerah dalam mencapai
+            cita-cita.
+        </p>
+    </section>
+
+    <!-- PENGALAMAN -->
+    <section id="pengalaman">
+        <h2>4. Pengalaman dan Aktivitas</h2>
+
+        <p>
+            Selama menjalani pendidikan, khususnya sebagai
+            mahasiswa Pendidikan Matematika, saya mengikuti
+            berbagai kegiatan akademik yang membantu meningkatkan
+            pengetahuan, keterampilan, dan kemampuan diri.
+        </p>
+
+        <ol>
+            <li>Mengikuti kegiatan perkuliahan dan diskusi bersama dosen serta teman-teman.</li>
+            <li>Mengerjakan tugas individu maupun kelompok.</li>
+            <li>Melakukan presentasi untuk melatih keberanian dan kemampuan berbicara di depan umum.</li>
+            <li>Mempelajari berbagai konsep matematika serta model dan metode pembelajaran.</li>
+            <li>Mengembangkan kemampuan berpikir kritis, kreatif, dan sistematis.</li>
+            <li>Belajar menggunakan teknologi sebagai sarana pendukung proses pembelajaran.</li>
+            <li>Bekerja sama dalam kelompok untuk menyelesaikan tugas dan proyek perkuliahan.</li>
+        </ol>
+
+        <p>
+            Dari berbagai aktivitas tersebut, saya belajar
+            tentang pentingnya kerja sama, tanggung jawab,
+            kedisiplinan, dan kemampuan mengatur waktu.
+        </p>
+    </section>
+
+    <!-- KARYA -->
+    <section id="karya">
+        <h2>5. Karya dan Proyek Pembelajaran</h2>
+
+        <p>
+            Sebagai mahasiswa Pendidikan Matematika, saya
+            berusaha mengembangkan kreativitas dan kemampuan
+            melalui berbagai tugas serta proyek pembelajaran.
+        </p>
+
+        <div class="karya">
+            <h3>a. Media Pembelajaran Berbasis Etnomatematika Kepulauan</h3>
+
+            <p>
+                Mengembangkan ide media pembelajaran yang
+                menghubungkan konsep matematika dengan budaya
+                dan kehidupan masyarakat kepulauan. Proyek ini
+                bertujuan memperkenalkan matematika melalui
+                lingkungan dan budaya lokal sehingga pembelajaran
+                menjadi lebih dekat dengan kehidupan sehari-hari.
+            </p>
+        </div>
+
+        <div class="karya">
+            <h3>b. Pembuatan Website Menggunakan HTML dan CSS</h3>
+
+            <p>
+                Mempelajari pembuatan website sederhana
+                menggunakan HTML dan CSS dengan tema pengenalan
+                Danau Tihu. Proyek ini membantu saya mengenal
+                teknologi digital dan meningkatkan keterampilan
+                dalam membuat halaman website.
+            </p>
+        </div>
+
+        <div class="karya">
+            <h3>c. Review Buku Pendidikan</h3>
+
+            <p>
+                Mengerjakan tugas review buku tentang Penelitian
+                Tindakan Kelas (PTK). Kegiatan ini membantu
+                meningkatkan kemampuan membaca, memahami isi buku,
+                menganalisis informasi, dan menyampaikan kembali
+                materi dalam bentuk ulasan.
+            </p>
+        </div>
+
+        <p>
+            Melalui berbagai karya dan proyek tersebut, saya
+            memperoleh pengalaman baru dalam mengembangkan
+            kreativitas, meningkatkan keterampilan teknologi,
+            serta menerapkan ilmu yang telah dipelajari
+            selama perkuliahan.
+        </p>
+    </section>
+
+    <!-- TUJUAN DAN HARAPAN -->
+    <section id="tujuan">
+        <h2>6. Tujuan dan Harapan</h2>
+
+        <h3>Tujuan</h3>
+
+        <p>
+            Tujuan saya adalah menyelesaikan pendidikan
+            Strata 1 (S1) di Universitas Pattimura dengan
+            hasil yang baik. Saya ingin terus meningkatkan
+            kemampuan akademik maupun nonakademik,
+            memperluas wawasan, serta mengembangkan potensi
+            diri agar menjadi pribadi yang lebih mandiri
+            dan bertanggung jawab.
+        </p>
+
+        <p>
+            Selain itu, saya ingin menjadi seorang pendidik
+            yang mampu memberikan ilmu pengetahuan,
+            membimbing peserta didik, serta menciptakan
+            suasana pembelajaran matematika yang kreatif,
+            menarik, dan menyenangkan.
+        </p>
+
+        <h3>Harapan</h3>
+
+        <p>
+            Harapan saya adalah dapat menyelesaikan pendidikan
+            tepat waktu dan meraih cita-cita menjadi seorang
+            guru matematika yang profesional, disiplin,
+            dan inspiratif.
+        </p>
+
+        <p>
+            Saya juga berharap dapat membanggakan kedua orang
+            tua dan keluarga yang selalu memberikan dukungan
+            serta semangat dalam perjalanan pendidikan saya.
+            Saya ingin ilmu yang saya peroleh selama kuliah
+            nantinya dapat bermanfaat bagi masyarakat,
+            khususnya dalam bidang pendidikan.
+        </p>
+
+        <p>
+            Saya menyadari bahwa perjalanan menuju kesuksesan
+            tidak selalu mudah. Namun, saya percaya bahwa
+            dengan doa, usaha, kesabaran, dan semangat
+            pantang menyerah, saya dapat mencapai impian
+            yang selama ini saya perjuangkan.
+        </p>
+    </section>
+
+    <!-- MOTTO -->
+    <section id="motto">
+        <h2>7. Motto Hidup</h2>
+
+        <div class="motto">
+            "Jangan pernah menyerah dalam mengejar impian,
+            karena kesuksesan tidak datang secara instan,
+            melainkan melalui proses, doa, usaha,
+            dan kerja keras."
+        </div>
+
+        <br>
+
+        <p>
+            Saya percaya bahwa setiap orang memiliki perjalanan
+            dan waktunya masing-masing untuk mencapai kesuksesan.
+            Oleh karena itu, saya ingin terus belajar,
+            memperbaiki diri, dan tidak membandingkan perjalanan
+            hidup saya dengan orang lain.
+        </p>
+
+        <p>
+            Bagi saya, kegagalan bukanlah akhir dari segalanya,
+            melainkan sebuah pelajaran untuk menjadi lebih kuat
+            dan lebih baik di masa depan.
+        </p>
+    </section>
+
+    <!-- PENUTUP -->
+    <section>
+        <h2>Penutup</h2>
+
+        <p>
+            Demikian portofolio diri ini saya buat sebagai
+            gambaran tentang identitas pribadi, perjalanan
+            pendidikan, pengalaman, aktivitas, karya,
+            serta tujuan dan harapan saya sebagai mahasiswa
+            Program Studi Pendidikan Matematika
+            Universitas Pattimura.
+        </p>
+
+        <p>
+            Saya berharap portofolio ini dapat menjadi
+            dokumentasi perjalanan pendidikan sekaligus
+            motivasi bagi diri saya untuk terus berkembang,
+            meningkatkan kemampuan, dan mempersiapkan
+            masa depan yang lebih baik.
+        </p>
+
+        <h3 style="text-align:center; color:#123c69;">
+            "Terus melangkah, terus belajar, dan jangan pernah
+            berhenti berjuang untuk masa depan yang lebih baik."
+        </h3>
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p style="text-align:center;">
+        &copy; 2026 Yosalina Dahoklory
+    </p>
+    <p style="text-align:center;">
+        Portofolio Mahasiswa Pendidikan Matematika
+    </p>
+    <p style="text-align:center;">
+        Universitas Pattimura
+di susun oleh Yosalina Dahoklory untuk memenuhi tugas Pemrograman web
+    </p>
+</footer>
+
+</body>
+</html>
