@@ -48,7 +48,7 @@
             background: linear-gradient(135deg, #123c69, #2878b5);
             color: white;
             text-align: center;
-            padding: 80px 20px;
+            padding: 60px 20px;
         }
 
         header h1 {
@@ -60,19 +60,16 @@
             font-size: 18px;
         }
 
-        .lingkaran {
-            width: 120px;
-            height: 120px;
-            background-color: white;
-            color: #123c69;
+        /* FOTO PROFIL */
+        .foto-profil {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
             border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 40px;
-            font-weight: bold;
+            border: 5px solid white;
+            display: block;
             margin: 0 auto 20px;
-            border: 5px solid #a8d8ff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
         }
 
         /* KONTEN */
@@ -172,6 +169,10 @@
             margin-top: 30px;
         }
 
+        footer p {
+            text-align: center;
+        }
+
         /* RESPONSIVE */
         @media (max-width: 650px) {
             nav a {
@@ -218,7 +219,9 @@
 
 <!-- HEADER -->
 <header>
-    <div class="lingkaran">YD</div>
+    <img src="ina.jpg"
+         class="foto-profil">
+
     <h1>YOSALINA DAHOKLORY</h1>
     <p>Mahasiswa Pendidikan Matematika</p>
     <p>Universitas Pattimura</p>
@@ -227,7 +230,7 @@
 
 <div class="container">
 
-    <!-- TENTANG DIRI -->
+    <!-- 1. TENTANG DIRI -->
     <section id="tentang">
         <h2>1. Tentang Diri Saya</h2>
 
@@ -260,7 +263,7 @@
         </p>
     </section>
 
-    <!-- BIODATA -->
+    <!-- 2. BIODATA -->
     <section id="biodata" class="biodata">
         <h2>2. Biodata Diri</h2>
 
@@ -271,7 +274,7 @@
         <p><b>Asal Daerah:</b> Kisar, Kabupaten Maluku Barat Daya</p>
     </section>
 
-    <!-- RIWAYAT PENDIDIKAN -->
+    <!-- 3. RIWAYAT PENDIDIKAN -->
     <section id="pendidikan">
         <h2>3. Riwayat Pendidikan</h2>
 
@@ -330,7 +333,7 @@
         </p>
     </section>
 
-    <!-- PENGALAMAN -->
+    <!-- 4. PENGALAMAN -->
     <section id="pengalaman">
         <h2>4. Pengalaman dan Aktivitas</h2>
 
@@ -358,7 +361,7 @@
         </p>
     </section>
 
-    <!-- KARYA -->
+    <!-- 5. KARYA DAN PROYEK -->
     <section id="karya">
         <h2>5. Karya dan Proyek Pembelajaran</h2>
 
@@ -414,7 +417,7 @@
         </p>
     </section>
 
-    <!-- TUJUAN DAN HARAPAN -->
+    <!-- 6. TUJUAN DAN HARAPAN -->
     <section id="tujuan">
         <h2>6. Tujuan dan Harapan</h2>
 
@@ -465,7 +468,7 @@
         </p>
     </section>
 
-    <!-- MOTTO -->
+    <!-- 7. MOTTO -->
     <section id="motto">
         <h2>7. Motto Hidup</h2>
 
@@ -494,7 +497,7 @@
     </section>
 
     <!-- PENUTUP -->
-    <section>
+    <section id="penutup">
         <h2>Penutup</h2>
 
         <p>
@@ -524,16 +527,10 @@
 
 <!-- FOOTER -->
 <footer>
-    <p style="text-align:center;">
-        &copy; 2026 Yosalina Dahoklory
-    </p>
-    <p style="text-align:center;">
-        Portofolio Mahasiswa Pendidikan Matematika
-    </p>
-    <p style="text-align:center;">
-        Universitas Pattimura
-di susun oleh Yosalina Dahoklory untuk memenuhi tugas Pemrograman web
-    </p>
+    <p>&copy; 2026 Yosalina Dahoklory</p>
+    <p>Portofolio Mahasiswa Pendidikan Matematika</p>
+    <p>Universitas Pattimura</p>
+    <p>Disusun oleh Yosalina Dahoklory untuk memenuhi tugas Pemrograman Web</p>
 </footer>
 
 </body>
